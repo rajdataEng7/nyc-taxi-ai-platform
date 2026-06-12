@@ -3,3 +3,5 @@ pandas
 pyspark
 pytest
 python-dotenv
+requests
+great_expectations
